@@ -19,7 +19,7 @@ The machine uses an InFocus IN124 DMD, a Stemi 2000-C microscope, an M405L3 405 
 3. Open [`ISA2026/maskwriter/expose.html`](ISA2026/maskwriter/expose.html), load the mask, select the exposure time, and expose it using the armed-screen workflow.
 4. For new calibration data, place the power-meter CSV logs in [`ISA2026/matlab_greyscale`](ISA2026/matlab_greyscale), update the settings at the top of the relevant MATLAB scripts, and run `run_all.m`.
 
-The detailed operating instructions are in the [maskwriter documentation](ISA2026/maskwriter/README.txt), [test-pattern documentation](ISA2026/test_patterns/README.txt), [MATLAB analysis documentation](ISA2026/matlab_greyscale/README.txt), and [calibration guide](ISA2026/calibration_guide/calibration_guide.pdf).
+The detailed operating instructions are in the [maskwriter documentation](ISA2026/maskwriter/README.txt), [test-pattern documentation](ISA2026/test_patterns/README.txt), [MATLAB analysis documentation](ISA2026/matlab_greyscale/README.txt), and [calibration guide](Calibration_guide.pdf).
 
 ## Important operating requirements
 
